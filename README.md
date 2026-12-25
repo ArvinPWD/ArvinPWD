@@ -30,9 +30,9 @@
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ArvinPWD&show_icons=true&theme=radical&include_all_commits=true&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ArvinPWD&show_icons=true&theme=radical&include_all_commits=true&hide_border=true&cache_seconds=86400)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ArvinPWD&theme=radical&layout=compact&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ArvinPWD&theme=radical&layout=compact&hide_border=true&cache_seconds=86400)
 
 </div>
 
