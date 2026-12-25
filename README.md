@@ -39,4 +39,3 @@
 ## Connect
 
 - 💬 Telegram: [@VinsPWD](https://VinsPWD.t.me)
-- 📦 Telegram Mods: [AkuaMods](https://akuamods.t.me)
